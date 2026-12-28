@@ -1,0 +1,19 @@
+# Numerical computing: arrays and calculations
+numpy
+# Data analysis: manipulation and cleaning
+pandas
+# Charts and graphs
+matplotlib
+# Statistical visualization
+seaborn
+# Interactive computing
+jupyter
+notebook
+# Machine learning
+scikit-learn
+# Scientific computing
+scipy
+# Interactive Charts
+plotly
+# Excel ,xlsx files
+openpyxl
