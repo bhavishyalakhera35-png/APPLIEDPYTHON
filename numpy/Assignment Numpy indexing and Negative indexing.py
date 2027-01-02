@@ -31,3 +31,10 @@ print("Last price:",prices[-1])
 # 9
 a = np.array([10,20,30,40,50,60,70,80])
 print("Third element from the end:",a[-3])
+# 10
+a = np.array([10,20,30,40,50])
+print("Array:",a)
+print("arr[0]:",a[0])
+print("arr[-5]:",a[-5])
+print("arr[4]:",a[4])
+print("arr[-1]:",a[-1])
