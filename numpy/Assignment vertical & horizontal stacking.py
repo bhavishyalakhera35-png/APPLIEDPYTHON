@@ -1,0 +1,62 @@
+import numpy as np
+# 1
+a = np.array([10,20,30])
+b = np.array([40,50,60])
+result = np.vstack((a,b))
+print(result)
+print("Shape:",result.shape)
+# 2
+a = np.array([10,20,30])
+b = np.array([40,50,60])
+result = np.hstack((a,b))
+print(result)
+# 3
+a = np.array([[1,2,3],[4,5,6]])
+b = np.array([[7,8,9],[10,11,12]])
+result = np.vstack((a,b))
+print(result)
+print("Shape:",result.shape)
+# 4
+a = np.array([[1,2,3],[4,5,6]])
+b = np.array([[7,8,9],[10,11,12]])
+result = np.hstack((a,b))
+print(result)
+print("Shape:",result.shape)
+# 5
+a = np.array([[1,2,3],[4,5,6]])
+b = np.array([[7,8,9],[10,11,12]])
+result = np.vstack((a,b))
+result = np.hstack((a,b))
+print(result)
+print("Shape:",result.shape)
+# 6
+group1 = np.array([75,80,85])
+group2 = np.array([70,90,95])
+result = np.vstack((group1,group2))
+print(result)
+# 7
+age = np.array([18,19,20])
+marks = np.array([80,85,90])
+result = np.hstack((age,marks))
+print(result)
+# 8
+a = np.array([1,2,3])
+b = np.array([4,5,6])
+c = np.array([7,8,9])
+result = np.vstack((a,b,c))
+print(result)
+# 9
+a = np.array([1,2,3])
+b = np.array([4,5,6])
+c = np.array([7,8,9])
+result = np.hstack((a,b,c))
+print(result)
+# 10
+a = np.array([1,2,3])
+b = np.array([4,5,6])
+v = np.vstack((a,b))
+h = np.hstack((a,b))
+print("Vertical Stacking:",v)
+print("Horizontal Stacking:",h)
+print("Vertical Shape:",v.shape)
+print("Horizontal Shape:",h.shape)
